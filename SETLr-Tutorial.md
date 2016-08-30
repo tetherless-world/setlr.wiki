@@ -127,7 +127,7 @@ These individual JSON-LD graphs are then aggregated together into the final grap
     foaf:name "Dave Jones" .
 ```
 
-There is a lot more to learn about using JSLDT that will help you create exactly the RDF that you want. The [JSLDT Template Language] wiki page has the full tutorial on it.
+There is a lot more to learn about using JSLDT that will help you create exactly the RDF that you want. The [[JSLDT Template Language]] wiki page has the full tutorial on it.
 
 # Loading RDF Data
 
