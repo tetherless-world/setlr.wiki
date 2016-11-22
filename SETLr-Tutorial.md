@@ -5,7 +5,7 @@ SETLr is a powerful tool for creating RDF from tabular sources. This page will t
 To start, check out the code from Github, optionally create a python virtual environment, and install it using pip:
 
 ```bash
-git clone git@github.com:tetherless-world/setlr.git
+git clone https://github.com/tetherless-world/setlr.git
 cd setlr
 
 # Optional, but recommended.
