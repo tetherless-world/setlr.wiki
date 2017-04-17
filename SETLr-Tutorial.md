@@ -64,7 +64,7 @@ The type _csvw:Table_ tells setlr that the table is to be interpreted as a CSV t
 | _owl:Ontology_ | OWL Ontology file in RDF | | RDF Graph |
 | _void:Dataset_ | RDF File | | RDF Graph |
 
-We will use `:table` in the transformation process to generate some RDF.
+We will use `:table` in the transformation process to generate some RDF. For more on Extract activities, see the [[Extract]] page.
 
 # Transforming tables into RDF using JSLDT
 
