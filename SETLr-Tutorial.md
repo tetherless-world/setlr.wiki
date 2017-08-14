@@ -61,6 +61,7 @@ The type _csvw:Table_ tells setlr that the table is to be interpreted as a CSV t
 | _csvw:Table, setl:Table_ | Comma (or other) Separated Value (CSV, TSV, etc.) | _csvw:delimiter_, _csvw:skipRows_ | Data Frame |
 | _setl:XPORT, setl:Table_ | SAS Transport (XPORT) file format | | Data Frame |
 | _setl:SAS7BDAT, setl:Table_ | SAS Dataset file format | | Data Frame |
+| _setl:Excel, setl:Table_ | XLS or XLSX file format | | Data Frame |
 | _owl:Ontology_ | OWL Ontology file in RDF | | RDF Graph |
 | _void:Dataset_ | RDF File | | RDF Graph |
 
