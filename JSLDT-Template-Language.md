@@ -54,7 +54,7 @@ The `@if` keyword is used to only include maps when the conditional Python expre
   "foaf:name": "{{row.Name}}",
   "http://schema.org/spouse": [{
     "@if" : "not isempty(row.MarriedTo)",
-    "@id" : "https://example.com/social/{{row.ID}}"
+    "@id" : "https://example.com/social/{{row.MarriedTo}}"
   }]
 }]
 ```
