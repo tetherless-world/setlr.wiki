@@ -5,14 +5,11 @@ SETLr is a powerful tool for creating RDF from tabular sources. This page will t
 To start, check out the code from Github, optionally create a python virtual environment, and install it using pip:
 
 ```bash
-git clone https://github.com/tetherless-world/setlr.git
-cd setlr
-
 # Optional, but recommended.
 virtualenv --no-site-packages venv
 source venv/bin/activate
 
-pip install -e .
+pip install setlr
 ```
 
 # Sample Data
@@ -165,3 +162,12 @@ SETLr loads data into a triple store if the type of the generated entity is _[sd
 :sparql_load a setl:Load, sd:Service;
   sd:endpoint <http://example.com/sparql>.
 ```
+
+# Runnning Your SETL Script
+You can run your SETL script using the `setlr` command:
+
+```bash
+$ setlr social.setl.ttl
+```
+
+It will create a file called `social.ttl` that matches the example.
