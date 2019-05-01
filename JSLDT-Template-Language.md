@@ -20,6 +20,16 @@ The full RDFlib package is also imported locally. Tables are processed by _using
     prov:used :table.
 ```
 
+Additionally, if you have a very large dataset, it might be important to persist the dataset to disk as it's generated instead of keeping it in memory. If this is important, add the type _setl:Persisted_ to the artifact:
+
+```
+<http://example.com/social> a void:Dataset, setl:Persisted;
+  prov:wasGeneratedBy [
+    a setl:Transform, setl:JSLDT;
+    prov:used :table.
+```
+
+
 JSLDT is processed as a tree, creating a new tree copy for each list, map, or value in the template. The strings of each key and value are processed as Jinja templates, which provides significant flexibility when creating the resulting template.
 The rest of this tutorial builds on the example started in the [[SETLr Tutorial]]. Extend the _prov:value_ of the transform with the templates we show below. We start with the template used in the SETLr Tutorial:
 
