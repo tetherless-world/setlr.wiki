@@ -86,11 +86,11 @@ The array around the conditional map is needed so that valid JSON-LD is produced
     foaf:name "Dave Jones" .
 
 <https://example.com/social/Alice> a foaf:Person ;
-    ns1:spouse <https://example.com/social/Alice> ;
+    ns1:spouse <https://example.com/social/Bob> ;
     foaf:name "Alice Smith" .
 
 <https://example.com/social/Bob> a foaf:Person ;
-    ns1:spouse <https://example.com/social/Bob> ;
+    ns1:spouse <https://example.com/social/Alice> ;
     foaf:name "Bob Smith" .
 ```
 
@@ -129,13 +129,13 @@ This results in the following RDF:
     foaf:name "Charles Brown" .
 
 <https://example.com/social/Alice> a foaf:Person ;
-    ns1:spouse <https://example.com/social/Alice> ;
+    ns1:spouse <https://example.com/social/Bob> ;
     foaf:knows <https://example.com/social/Bob>,
         <https://example.com/social/Charles> ;
     foaf:name "Alice Smith" .
 
 <https://example.com/social/Bob> a foaf:Person ;
-    ns1:spouse <https://example.com/social/Bob> ;
+    ns1:spouse <https://example.com/social/Alice> ;
     foaf:knows <https://example.com/social/Alice>,
         <https://example.com/social/Charles> ;
     foaf:name "Bob Smith" .
