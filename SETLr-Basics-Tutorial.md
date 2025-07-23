@@ -164,7 +164,7 @@ SETLr loads data into a triple store if the type of the generated entity is _[sd
 ```
 
 # Runnning Your SETL Script
-You can run your SETL script using the `setlr` command:
+The complete file for this is available in [social.setl.ttl](https://github.com/tetherless-world/setlr/blob/master/example/social.setl.ttl). You can run your SETL script using the `setlr` command:
 
 ```bash
 $ setlr social.setl.ttl
